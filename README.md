@@ -51,3 +51,14 @@ Windows 下按 **Play** 会自动尝试打开两个串口。
 - **XR Eye Offset** 只调整头显视角，单位是米。`X` 增大往右，`Y` 增大往上，`Z` 增大往前。
 
 例如，驾驶视角太靠后，可以把 `03_Drive` 的 **XR Eye Offset → Z** 从 `0.30` 改为 `0.35`，将视角向前移 5 厘米。保存场景后，坐在实际体验位置，戴上头显重新进入 Play Mode 检查。
+
+# Haptic rendering
+
+| Scene | Haptic Rendering |
+|-------|------------------|
+| Grass | 100 Hz vibration |
+| Sand | 5 Hz vibration |
+| Stone | Static force |
+| Ocean | Static force-based moving sensation |
+| Starting Engine | 50 Hz vibration |
+| Crossing River | Static force |
